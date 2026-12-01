@@ -121,7 +121,7 @@ def _(mo, orange, purple):
     header = mo.md(
         f"""
     # Group 4 · “Growing internet use brings birth rates down.”
-    **Members:** Rosemary Marion Ndyemanya · Eshal Subaida Nazar · Niels Löckmann
+    **Members:** Rosemary Marion Ndyemanya · Eshal Subaida Nazar · Niels
 
     - **Why this claim:** Falling birth rates are often blamed on screens. New studies from 2026 link smartphones to fewer births, while older studies find effects in both directions.
     - **Why these indicators:** The birth rate is what the claim is about, internet use is the claimed cause. GDP per capita, rural population and life expectancy show whether wealth, cities or simply time move just as closely with births.
